@@ -48,7 +48,7 @@ def navbar():
     with col1:
         st.markdown("""
         <h1 style='color:white; margin-top:-10px;'>
-            ✍️ AIGen Write
+            ✍️ AIR Write
         </h1>
         """, unsafe_allow_html=True)
 
