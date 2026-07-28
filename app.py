@@ -2,7 +2,7 @@ import streamlit as st
 from navbar import navbar
 
 st.set_page_config(
-    page_title="AIGen Write",
+    page_title="AIR Write",
     page_icon="✍️",
     layout="wide"
 )
