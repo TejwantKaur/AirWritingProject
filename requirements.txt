@@ -1,0 +1,22 @@
+# Compatible with Python 3.12 and the current project .venv.
+streamlit==1.57.0
+streamlit-webrtc==0.64.6
+
+mediapipe==0.10.35
+protobuf==7.34.1
+opencv-contrib-python==4.13.0.92
+av==16.1.0
+
+torch==2.11.0
+torchvision==0.26.0
+
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-learn==1.8.0
+pillow==12.2.0
+tqdm==4.67.3
+
+symspellpy==6.9.0
+setuptools==81.0.0
