@@ -48,7 +48,7 @@ def navbar():
     with col1:
         st.markdown("""
         <h1 style='color:white; margin-top:-10px;'>
-            ✍️ AIR Write
+            ✍️ AetherText
         </h1>
         """, unsafe_allow_html=True)
 
